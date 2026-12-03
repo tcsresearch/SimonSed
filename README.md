@@ -1,3 +1,5 @@
+<img src="https://github.com/tcsresearch/SimonSed/blob/main/SimonSed_Logo.jpg">
+
 # SimonSed
 Simplify usage of the sed utility.
 
